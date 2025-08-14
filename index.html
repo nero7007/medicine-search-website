@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليل الأدوية والعلاجات</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-pills"></i>
+                    <h1>دليل الأدوية</h1>
+                </div>
+                <nav class="nav">
+                    <a href="#home">الرئيسية</a>
+                    <a href="#about">حول الموقع</a>
+                    <a href="#contact">اتصل بنا</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <!-- Hero Section -->
+            <div class="hero">
+                <h1 class="hero-title">دليل الأدوية والعلاجات</h1>
+                <p class="hero-description">
+                    اكتب الأعراض التي تعاني منها وسنقترح عليك الأدوية المناسبة مع معلومات شاملة عن فوائدها وآثارها الجانبية
+                </p>
+            </div>
+
+            <!-- Search Section -->
+            <div class="search-card">
+                <div class="search-header">
+                    <h2>ابحث عن الأدوية المناسبة</h2>
+                </div>
+                <div class="search-content">
+                    <div class="search-input-group">
+                        <input 
+                            type="text" 
+                            id="symptomsInput" 
+                            placeholder="اكتب الأعراض التي تعاني منها... مثل: صداع، حمى، سعال"
+                            class="search-input"
+                        >
+                        <button id="searchBtn" class="search-btn">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </div>
+
+                    <!-- Quick Suggestions -->
+                    <div class="suggestions">
+                        <p class="suggestions-label">اقتراحات سريعة:</p>
+                        <div class="suggestions-list">
+                            <span class="suggestion-badge" data-symptom="صداع">صداع</span>
+                            <span class="suggestion-badge" data-symptom="حمى">حمى</span>
+                            <span class="suggestion-badge" data-symptom="سعال">سعال</span>
+                            <span class="suggestion-badge" data-symptom="ألم المعدة">ألم المعدة</span>
+                            <span class="suggestion-badge" data-symptom="التهاب الحلق">التهاب الحلق</span>
+                            <span class="suggestion-badge" data-symptom="أرق">أرق</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Loading -->
+            <div id="loading" class="loading hidden">
+                <div class="loading-spinner">
+                    <i class="fas fa-spinner fa-spin"></i>
+                </div>
+                <p>جاري البحث عن الأدوية المناسبة...</p>
+            </div>
+
+            <!-- No Results -->
+            <div id="noResults" class="no-results hidden">
+                <div class="no-results-content">
+                    <p>لم يتم العثور على أدوية مناسبة للأعراض المذكورة.</p>
+                    <p class="no-results-subtitle">جرب استخدام كلمات مختلفة أو استشر طبيباً مختصاً.</p>
+                </div>
+            </div>
+
+            <!-- Results Section -->
+            <div id="resultsSection" class="results-section hidden">
+                <h2 id="resultsTitle" class="results-title"></h2>
+                <div id="resultsContainer" class="results-container"></div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>تنبيه مهم</h3>
+                    <p>هذا الموقع للأغراض التعليمية فقط. يجب استشارة طبيب مختص قبل تناول أي دواء.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط مفيدة</h3>
+                    <ul>
+                        <li><a href="#">وزارة الصحة</a></li>
+                        <li><a href="#">نقابة الصيادلة</a></li>
+                        <li><a href="#">الطوارئ الطبية</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>تواصل معنا</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 دليل الأدوية والعلاجات. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="medicine-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
